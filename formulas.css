@@ -1,0 +1,25 @@
+{
+  "formulas": [
+    {
+      "name": "Drop a vowel",
+      "description": "Take a real word and remove a vowel.",
+      "examples": ["Tumblr", "Flickr", "Fiverr", "Grindr"]
+    },
+    {
+      "name": "Two nouns smashed together",
+      "description": "Pick two unrelated nouns and combine them.",
+      "examples": ["Facebook", "Snapchat", "Dropbox", "Mailchimp"]
+    },
+    {
+      "name": "Verb as noun",
+      "description": "Use a verb and treat it like a thing.",
+      "examples": ["Stripe", "Notion", "Float", "Pitch"]
+    },
+    {
+      "name": "Made-up word",
+      "description": "Invent something short and pronounceable.",
+      "examples": ["Spotify", "Xerox", "Kodak", "Skype"]
+    }
+  ]
+}
+```
